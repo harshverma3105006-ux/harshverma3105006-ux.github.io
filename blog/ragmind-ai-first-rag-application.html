@@ -1,4 +1,3 @@
-﻿```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary SEO -->
-    <title>How I Built My First RAG Application â€” Harsh Verma</title>
+    <title>How I Built My First RAG Application — Harsh Verma</title>
 
     <meta name="description"
         content="Harsh Verma shares his journey building RAGMind-AI, a Retrieval-Augmented Generation system. Learn about RAG architecture, technology choices, and lessons from building AI applications.">
@@ -23,12 +22,13 @@
     <link rel="canonical"
         href="https://harshverma3105006-ux.github.io/blog/ragmind-ai-first-rag-application.html">
 
-    <!-- Theme -->
+    <!-- Theme & Favicon -->
     <meta name="theme-color" content="#0a0a0a">
+    <link rel="icon" type="image/jpeg" href="../profile.jpg.jpeg">
 
     <!-- Open Graph -->
     <meta property="og:type" content="article">
-    <meta property="og:title" content="How I Built My First RAG Application â€” Harsh Verma">
+    <meta property="og:title" content="How I Built My First RAG Application — Harsh Verma">
     <meta property="og:description"
         content="Harsh Verma shares his journey building RAGMind-AI, a Retrieval-Augmented Generation system. Learn about RAG architecture, technology choices, and lessons from building AI applications.">
     <meta property="og:url"
@@ -45,7 +45,7 @@
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="How I Built My First RAG Application â€” Harsh Verma">
+    <meta name="twitter:title" content="How I Built My First RAG Application — Harsh Verma">
     <meta name="twitter:description"
         content="Harsh Verma shares his journey building RAGMind-AI, a Retrieval-Augmented Generation system. Learn about RAG architecture, technology choices, and lessons from building AI applications.">
     <meta name="twitter:image"
@@ -56,7 +56,7 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "How I Built My First RAG Application â€” Lessons from RAGMind-AI",
+        "headline": "How I Built My First RAG Application — Lessons from RAGMind-AI",
         "description": "Harsh Verma shares his journey building RAGMind-AI, a Retrieval-Augmented Generation system. Learn about RAG architecture, technology choices, and lessons from building AI applications.",
         "url": "https://harshverma3105006-ux.github.io/blog/ragmind-ai-first-rag-application.html",
         "mainEntityOfPage": {
@@ -77,33 +77,34 @@
 </head>
 
 <body class="article-page">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header>
         <div class="header-content">
-            <a href="https://harshverma3105006-ux.github.io/" class="logo">
+            <a href="../index.html" class="logo">
                 HARSH<span>.</span>
             </a>
 
-            <a href="https://harshverma3105006-ux.github.io/#projects" class="nav-link">
+            <a href="../index.html#projects" class="nav-link">
                 Back to Portfolio
             </a>
         </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <div class="article-container">
 
             <article>
 
                 <header class="article-header">
-                    <h1>How I Built My First RAG Application â€” Lessons from RAGMind-AI</h1>
+                    <h1>How I Built My First RAG Application — Lessons from RAGMind-AI</h1>
 
                     <div class="article-meta">
                         <span>By Harsh Verma</span>
-                        <span>â€¢</span>
+                        <span aria-hidden="true">•</span>
                         <span>October 2026</span>
-                        <span>â€¢</span>
+                        <span aria-hidden="true">•</span>
                         <span>Generative AI</span>
                     </div>
                 </header>
@@ -114,7 +115,7 @@
                     <p>
                         Building my first Retrieval-Augmented Generation (RAG) application has been one of the most
                         challenging and rewarding projects I've worked on. RAGMind-AI is still very much a work in
-                        progress, but I wanted to share what I've learned so farâ€”not the polished "success story," but
+                        progress, but I wanted to share what I've learned so far—not the polished "success story," but
                         the real journey of understanding RAG systems, making technology choices, and learning what
                         works and what doesn't.
                     </p>
@@ -157,7 +158,7 @@
                     </p>
 
                     <p>
-                        Here's why this matters: Large language models like Gemini can hallucinateâ€”they generate
+                        Here's why this matters: Large language models like Gemini can hallucinate—they generate
                         plausible-sounding but incorrect information. RAG helps ground an LLM's response in retrieved
                         document content by providing relevant passages as context.
                     </p>
@@ -189,17 +190,17 @@
                     <div class="architecture-flow">
                         <code>
 PDF / Document<br>
-â†“<br>
+↓<br>
 OCR + Loader<br>
-â†“<br>
+↓<br>
 Chunking<br>
-â†“<br>
+↓<br>
 Embeddings<br>
-â†“<br>
+↓<br>
 Vector Database<br>
-â†“<br>
+↓<br>
 Retrieval<br>
-â†“<br>
+↓<br>
 LLM Response
                         </code>
                     </div>
@@ -305,19 +306,19 @@ LLM Response
                     <h2>What is Complete vs. What is In Development</h2>
 
                     <div class="status-box complete">
-                        <strong>âœ… Complete:</strong>
+                        <strong>✅ Complete:</strong>
                         Document processing pipeline, OCR integration, text chunking, embedding generation with BGE,
                         vector storage concepts, system architecture design.
                     </div>
 
                     <div class="status-box in-progress">
-                        <strong>ðŸš§ In Progress:</strong>
+                        <strong>🚧 In Progress:</strong>
                         FastAPI backend implementation, full database integration with ChromaDB and FAISS,
                         query processing, LLM response generation, end-to-end testing.
                     </div>
 
                     <div class="status-box future">
-                        <strong>âŒ Future Work:</strong>
+                        <strong>❌ Future Work:</strong>
                         Frontend user interface, deployment and hosting, performance optimization, user testing,
                         production-level security, scalability improvements.
                     </div>
@@ -420,7 +421,7 @@ LLM Response
                         on LinkedIn.
                     </p>
 
-                    <a href="https://harshverma3105006-ux.github.io/#contact" class="btn">
+                    <a href="../index.html#contact" class="btn">
                         Contact Me
                     </a>
 
@@ -431,7 +432,10 @@ LLM Response
             <section class="author-section">
 
                 <div class="author-image">
-                    <img src="../profile.jpg.jpeg" alt="Harsh Verma">
+                    <picture>
+                        <source srcset="../profile-optimized.webp" type="image/webp">
+                        <img src="../profile.jpg.jpeg" alt="Harsh Verma" width="353" height="470" decoding="async">
+                    </picture>
                 </div>
 
                 <div class="author-info">
@@ -470,8 +474,8 @@ LLM Response
             </section>
 
             <div class="back-to-portfolio">
-                <a href="https://harshverma3105006-ux.github.io/">
-                    â† Back to Portfolio
+                <a href="../index.html">
+                    ← Back to Portfolio
                 </a>
             </div>
 
@@ -480,15 +484,13 @@ LLM Response
     </main>
 
     <footer>
-        <p>Â© 2026 Harsh Verma. All rights reserved.</p>
+        <p>© <span id="currentYear">2026</span> Harsh Verma. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="../privacy-policy.html">Privacy Policy</a>
+        </p>
     </footer>
 
+    <script src="../js/script.js"></script>
 </body>
 
 </html>
-```
-
-
-
-
-
