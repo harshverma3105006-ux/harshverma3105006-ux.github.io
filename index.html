@@ -408,11 +408,40 @@
             </div>
 
 
-            <div class="projects-grid">
+            <div class="projects-explorer-bar">
+                <div class="project-filters" id="projectFilters" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                        All <span class="filter-count" aria-hidden="true">3</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">
+                        AI/ML <span class="filter-count" aria-hidden="true">3</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="genai" aria-pressed="false">
+                        GenAI <span class="filter-count" aria-hidden="true">1</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="automation" aria-pressed="false">
+                        Automation <span class="filter-count" aria-hidden="true">1</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">
+                        Security <span class="filter-count" aria-hidden="true">1</span>
+                    </button>
+                </div>
+
+                <div class="projects-explorer-meta">
+                    <p class="projects-filter-status" id="projectsFilterStatus" role="status" aria-live="polite">
+                        Showing all 3 projects
+                    </p>
+                    <button type="button" class="filter-reset-btn" id="projectsResetBtn" aria-label="Reset project filter to show all" hidden>
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
 
                 <!-- RAGMind AI -->
 
-                <article class="project-card">
+                <article class="project-card" data-categories="ai-ml genai">
 
                     <div class="project-top">
 
@@ -497,7 +526,7 @@
 
                 <!-- Project HELIX -->
 
-                <article class="project-card">
+                <article class="project-card" data-categories="ai-ml automation">
 
                     <div class="project-top">
 
@@ -531,7 +560,7 @@
 
                 <!-- Network Intrusion Detection -->
 
-                <article class="project-card">
+                <article class="project-card" data-categories="ai-ml security">
 
                     <div class="project-top">
 
@@ -561,6 +590,14 @@
 
                 </article>
 
+            </div>
+
+            <div class="projects-empty-state" id="projectsEmptyState" hidden>
+                <p class="projects-empty-title">No projects match this category.</p>
+                <p class="projects-empty-hint">Try another filter or return to all featured work.</p>
+                <button type="button" class="btn btn-secondary" id="projectsEmptyReset">
+                    Show All Projects
+                </button>
             </div>
 
         </section>
@@ -787,6 +824,7 @@
 
     <script src="js/script.js"></script>
     <script src="js/search.js"></script>
+    <script src="js/projects.js"></script>
 
 </body>
 
