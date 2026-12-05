@@ -1,0 +1,258 @@
+[
+    {
+        "id": "project-ragmind-ai",
+        "title": "RAGMind AI",
+        "category": "Project",
+        "description": "AI-powered Retrieval-Augmented Generation system for interacting with documents using semantic search, embeddings, vector databases, and LLM responses.",
+        "keywords": [
+            "Python",
+            "FastAPI",
+            "RAG",
+            "BGE",
+            "ChromaDB",
+            "FAISS",
+            "Gemini",
+            "OCR",
+            "Vector DB",
+            "Retrieval",
+            "In Development"
+        ],
+        "url": "index.html#projects"
+    },
+    {
+        "id": "project-helix",
+        "title": "Project HELIX",
+        "category": "Project",
+        "description": "Intelligent software project focused on building modular AI-powered workflows and practical automation systems.",
+        "keywords": [
+            "Python",
+            "AI",
+            "APIs",
+            "Automation",
+            "AI System",
+            "Workflows"
+        ],
+        "url": "index.html#projects"
+    },
+    {
+        "id": "project-nids",
+        "title": "Network Intrusion Detection",
+        "category": "Project",
+        "description": "Machine learning based security project designed to identify suspicious network activity and potential intrusion patterns.",
+        "keywords": [
+            "Python",
+            "Machine Learning",
+            "Security",
+            "ML",
+            "NIDS"
+        ],
+        "url": "index.html#projects"
+    },
+    {
+        "id": "blog-ragmind-ai",
+        "title": "How I Built My First RAG Application — Lessons from RAGMind-AI",
+        "category": "Blog",
+        "description": "Technical article covering RAG architecture, OCR + chunking, BGE embeddings, ChromaDB, FAISS, Gemini, and engineering lessons.",
+        "keywords": [
+            "Blog",
+            "Article",
+            "Case Study",
+            "RAG",
+            "RAGMind-AI",
+            "Generative AI",
+            "Embeddings",
+            "FastAPI",
+            "OCR"
+        ],
+        "url": "blog/ragmind-ai-first-rag-application.html"
+    },
+    {
+        "id": "skill-ai-ml",
+        "title": "AI & Machine Learning",
+        "category": "Skill",
+        "description": "Machine Learning, Deep Learning, Generative AI, NLP, RAG, and intelligent application development.",
+        "keywords": [
+            "Python",
+            "ML",
+            "DL",
+            "GenAI",
+            "NLP",
+            "RAG",
+            "Artificial Intelligence",
+            "Deep Learning"
+        ],
+        "url": "index.html#skills"
+    },
+    {
+        "id": "skill-development",
+        "title": "Development",
+        "category": "Skill",
+        "description": "Building responsive interfaces, APIs, backend systems, and full-stack applications.",
+        "keywords": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "FastAPI",
+            "APIs",
+            "Backend",
+            "Full-stack"
+        ],
+        "url": "index.html#skills"
+    },
+    {
+        "id": "skill-data-infra",
+        "title": "Data & Infrastructure",
+        "category": "Skill",
+        "description": "Working with databases, vector search, data processing, and AI application infrastructure.",
+        "keywords": [
+            "SQL",
+            "MongoDB",
+            "ChromaDB",
+            "Git",
+            "FAISS",
+            "Vector Search",
+            "Databases"
+        ],
+        "url": "index.html#skills"
+    },
+    {
+        "id": "section-home",
+        "title": "Home — Harsh Verma",
+        "category": "Section",
+        "description": "AI/ML Engineer & Generative AI Developer designing and building practical intelligent systems.",
+        "keywords": [
+            "Harsh Verma",
+            "HARSH.OS",
+            "Hero",
+            "AI Engineering Lab"
+        ],
+        "url": "index.html#home"
+    },
+    {
+        "id": "section-about",
+        "title": "About — Identity",
+        "category": "Section",
+        "description": "Computer Science student focused on Artificial Intelligence, Machine Learning, Generative AI, RAG systems, and semantic search.",
+        "keywords": [
+            "About",
+            "Identity",
+            "Computer Science",
+            "Semantic Search"
+        ],
+        "url": "index.html#about"
+    },
+    {
+        "id": "section-skills",
+        "title": "Technical Stack",
+        "category": "Section",
+        "description": "Core capabilities across AI & Machine Learning, Development, and Data & Infrastructure.",
+        "keywords": [
+            "Skills",
+            "Capabilities",
+            "Stack"
+        ],
+        "url": "index.html#skills"
+    },
+    {
+        "id": "section-projects",
+        "title": "Projects — Selected Work",
+        "category": "Section",
+        "description": "Featured systems: RAGMind AI, Project HELIX, and Network Intrusion Detection.",
+        "keywords": [
+            "Projects",
+            "Portfolio",
+            "Selected Work"
+        ],
+        "url": "index.html#projects"
+    },
+    {
+        "id": "section-lab",
+        "title": "AI Lab — HARSH.OS",
+        "category": "Section",
+        "description": "HARSH.OS personal AI engineering workspace and experiments terminal.",
+        "keywords": [
+            "AI Lab",
+            "HARSH.OS",
+            "Experiments",
+            "Terminal"
+        ],
+        "url": "index.html#lab"
+    },
+    {
+        "id": "section-experience",
+        "title": "Experience & Growth",
+        "category": "Section",
+        "description": "B.Tech in Computer Science (AI & ML specialization, 2023 — Present) and ongoing AI/ML projects.",
+        "keywords": [
+            "Experience",
+            "Journey",
+            "B.Tech",
+            "Computer Science",
+            "Timeline"
+        ],
+        "url": "index.html#experience"
+    },
+    {
+        "id": "section-contact",
+        "title": "Contact — Let's Connect",
+        "category": "Contact",
+        "description": "Get in touch via email, GitHub, or LinkedIn for ideas, opportunities, or engineering problems.",
+        "keywords": [
+            "Contact",
+            "Email",
+            "Connect",
+            "harsh2304311530017@gmail.com"
+        ],
+        "url": "index.html#contact"
+    },
+    {
+        "id": "contact-email",
+        "title": "Email Harsh Verma",
+        "category": "Contact",
+        "description": "Direct email: harsh2304311530017@gmail.com",
+        "keywords": [
+            "Email",
+            "mailto",
+            "harsh2304311530017@gmail.com"
+        ],
+        "url": "mailto:harsh2304311530017@gmail.com"
+    },
+    {
+        "id": "nav-github",
+        "title": "GitHub — harshverma3105006-ux",
+        "category": "Navigation",
+        "description": "External GitHub profile for Harsh Verma.",
+        "keywords": [
+            "GitHub",
+            "Repositories",
+            "Code"
+        ],
+        "url": "https://github.com/harshverma3105006-ux",
+        "external": true
+    },
+    {
+        "id": "nav-linkedin",
+        "title": "LinkedIn — Harsh Verma",
+        "category": "Navigation",
+        "description": "External LinkedIn profile for Harsh Verma.",
+        "keywords": [
+            "LinkedIn",
+            "Profile",
+            "Network"
+        ],
+        "url": "https://www.linkedin.com/in/harsh-verma-4930ab330/",
+        "external": true
+    },
+    {
+        "id": "nav-privacy",
+        "title": "Privacy Policy",
+        "category": "Navigation",
+        "description": "Static site privacy policy and data collection overview.",
+        "keywords": [
+            "Privacy",
+            "Policy",
+            "Legal"
+        ],
+        "url": "privacy-policy.html"
+    }
+]
