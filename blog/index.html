@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Engineering Blog | Harsh Verma</title>
+
+    <meta name="description"
+        content="Explore practical articles by Harsh Verma on Generative AI, Machine Learning, RAG systems, Python and AI engineering.">
+
+    <meta name="author" content="Harsh Verma">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical"
+        href="https://harshverma3105006-ux.github.io/blog/">
+
+    <meta name="theme-color" content="#0a0a0a">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/blog.css">
+
+    <link rel="icon" type="image/jpeg" href="../profile.jpg.jpeg">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Engineering Blog | Harsh Verma">
+    <meta property="og:description" content="Explore practical articles by Harsh Verma on Generative AI, Machine Learning, RAG systems, Python and AI engineering.">
+    <meta property="og:url" content="https://harshverma3105006-ux.github.io/blog/">
+    <meta property="og:site_name" content="Harsh Verma">
+    <meta property="og:image" content="https://harshverma3105006-ux.github.io/profile.jpg.jpeg">
+    <meta property="og:image:alt" content="Harsh Verma - AI/ML Engineer">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AI Engineering Blog | Harsh Verma">
+    <meta name="twitter:description" content="Practical articles on Generative AI, Machine Learning, RAG systems, Python and AI engineering.">
+    <meta name="twitter:image" content="https://harshverma3105006-ux.github.io/profile.jpg.jpeg">
+
+    <!-- Blog Collection Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": "https://harshverma3105006-ux.github.io/blog/#webpage",
+                "url": "https://harshverma3105006-ux.github.io/blog/",
+                "name": "AI Engineering Blog | Harsh Verma",
+                "description": "Explore practical articles by Harsh Verma on Generative AI, Machine Learning, RAG systems, Python and AI engineering.",
+                "isPartOf": {
+                    "@id": "https://harshverma3105006-ux.github.io/#website"
+                },
+                "mainEntity": {
+                    "@id": "https://harshverma3105006-ux.github.io/blog/#blog"
+                }
+            },
+            {
+                "@type": "Blog",
+                "@id": "https://harshverma3105006-ux.github.io/blog/#blog",
+                "name": "AI Engineering Blog",
+                "url": "https://harshverma3105006-ux.github.io/blog/",
+                "author": {
+                    "@type": "Person",
+                    "@id": "https://harshverma3105006-ux.github.io/#person",
+                    "name": "Harsh Verma"
+                },
+                "blogPost": [
+                    {
+                        "@type": "BlogPosting",
+                        "@id": "https://harshverma3105006-ux.github.io/blog/ragmind-ai-first-rag-application.html",
+                        "headline": "How I Built My First RAG Application — Lessons from RAGMind-AI",
+                        "url": "https://harshverma3105006-ux.github.io/blog/ragmind-ai-first-rag-application.html",
+                        "datePublished": "2026-10-08",
+                        "author": {
+                            "@id": "https://harshverma3105006-ux.github.io/#person"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="blog-page">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- HEADER -->
+
+    <header class="blog-header">
+
+        <nav class="blog-nav" aria-label="Blog navigation">
+
+            <a href="../index.html" class="blog-logo">
+                HARSH<span>.</span>
+            </a>
+
+            <div class="blog-nav-links">
+                <a href="../index.html">Portfolio</a>
+                <a href="#articles">Articles</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- HERO -->
+
+        <section class="blog-hero">
+
+            <p class="blog-eyebrow">
+                HARSH.OS / KNOWLEDGE BASE
+            </p>
+
+            <h1>
+                Ideas into
+                <span>Engineering.</span>
+            </h1>
+
+            <p>
+                Practical notes, experiments and lessons from building
+                AI applications, Generative AI systems and software projects.
+            </p>
+
+        </section>
+
+        <!-- ARTICLES -->
+
+        <section class="blog-content" id="articles">
+
+            <div class="blog-section-heading">
+
+                <div>
+                    <p class="blog-label">THE KNOWLEDGE BASE</p>
+                    <h2>Latest Articles</h2>
+                </div>
+
+                <span id="articleCount">4 articles</span>
+
+            </div>
+
+            <!-- SEARCH AND FILTERS -->
+
+            <div class="blog-toolbar">
+
+                <label class="blog-search">
+
+                    <span aria-hidden="true">⌕</span>
+
+                    <input
+                        type="search"
+                        id="blogSearch"
+                        placeholder="Search articles..."
+                        aria-label="Search blog articles">
+
+                </label>
+
+                <div class="blog-filters"
+                    role="group"
+                    aria-label="Filter articles by category">
+
+                    <button class="blog-filter active"
+                        type="button"
+                        data-category="all"
+                        aria-pressed="true">
+                        All
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="genai"
+                        aria-pressed="false">
+                        Generative AI
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="rag"
+                        aria-pressed="false">
+                        RAG
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="machine-learning"
+                        aria-pressed="false">
+                        Machine Learning
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="fastapi"
+                        aria-pressed="false">
+                        FastAPI
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="automation"
+                        aria-pressed="false">
+                        Automation / MCP
+                    </button>
+
+                    <button class="blog-filter"
+                        type="button"
+                        data-category="security"
+                        aria-pressed="false">
+                        Security
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- BLOG GRID -->
+
+            <div class="blog-grid" id="blogGrid">
+
+                <!-- ARTICLE 01: RAGMIND AI -->
+
+                <article class="blog-card"
+                    data-category="genai rag"
+                    data-title="How I Built My First RAG Application"
+                    data-description="RAGMind AI, Retrieval-Augmented Generation, architecture and lessons from building an AI application.">
+
+                    <div class="blog-card-top">
+
+                        <span class="blog-card-category">
+                            GENERATIVE AI · RAG
+                        </span>
+
+                        <span class="blog-card-number">01</span>
+
+                    </div>
+
+                    <h3>
+                        How I Built My First RAG Application
+                    </h3>
+
+                    <p>
+                        My journey building RAGMind-AI, exploring
+                        Retrieval-Augmented Generation, system architecture,
+                        technology choices and practical lessons.
+                    </p>
+
+                    <div class="blog-card-meta">
+
+                        <time datetime="2026-10-08">
+                            October 8, 2026
+                        </time>
+
+                        <span class="reading-time"
+                            data-article="ragmind-ai-first-rag-application.html">
+                            Reading time
+                        </span>
+
+                    </div>
+
+                    <a href="ragmind-ai-first-rag-application.html"
+                        class="blog-read-link">
+                        Read Article →
+                    </a>
+
+                </article>
+
+                <!-- ARTICLE 02: FASTAPI -->
+
+                <article class="blog-card"
+                    data-category="backend fastapi"
+                    data-title="Building a Backend with FastAPI"
+                    data-description="Project HELIX backend development, REST APIs, authentication, PDF uploads and knowledge management.">
+
+                    <div class="blog-card-top">
+
+                        <span class="blog-card-category">
+                            BACKEND · FASTAPI
+                        </span>
+
+                        <span class="blog-card-number">02</span>
+
+                    </div>
+
+                    <h3>
+                        Building a Backend with FastAPI
+                    </h3>
+
+                    <p>
+                        My practical journey building the Project HELIX backend,
+                        including REST APIs, authentication, project management,
+                        PDF uploads and knowledge resources.
+                    </p>
+
+                    <div class="blog-card-meta">
+
+                        <span>Project HELIX</span>
+
+                        <span class="blog-status progress">
+                            In Progress
+                        </span>
+
+                    </div>
+
+                    <span class="blog-coming-soon">
+                        Article coming soon
+                    </span>
+
+                </article>
+
+                <!-- ARTICLE 03: MCP SERVER -->
+
+                <article class="blog-card"
+                    data-category="genai automation"
+                    data-title="Building My Own MCP Server"
+                    data-description="Learning Model Context Protocol, tools, resources and connecting AI applications with external capabilities.">
+
+                    <div class="blog-card-top">
+
+                        <span class="blog-card-category">
+                            GENERATIVE AI · MCP
+                        </span>
+
+                        <span class="blog-card-number">03</span>
+
+                    </div>
+
+                    <h3>
+                        Building My Own MCP Server
+                    </h3>
+
+                    <p>
+                        Exploring Model Context Protocol from zero to advanced:
+                        server architecture, tools, resources and practical
+                        AI integrations.
+                    </p>
+
+                    <div class="blog-card-meta">
+
+                        <span>HELIX MCP Server</span>
+
+                        <span class="blog-status progress">
+                            In Progress
+                        </span>
+
+                    </div>
+
+                    <span class="blog-coming-soon">
+                        Article coming soon
+                    </span>
+
+                </article>
+
+                <!-- ARTICLE 04: NETWORK INTRUSION DETECTION -->
+
+                <article class="blog-card"
+                    data-category="machine-learning security"
+                    data-title="Network Intrusion Detection Using Machine Learning"
+                    data-description="Exploring machine learning techniques for network traffic analysis and intrusion detection.">
+
+                    <div class="blog-card-top">
+
+                        <span class="blog-card-category">
+                            MACHINE LEARNING · SECURITY
+                        </span>
+
+                        <span class="blog-card-number">04</span>
+
+                    </div>
+
+                    <h3>
+                        Network Intrusion Detection Using Machine Learning
+                    </h3>
+
+                    <p>
+                        Exploring how machine learning can analyze network traffic,
+                        identify suspicious patterns and help detect potential
+                        security threats.
+                    </p>
+
+                    <div class="blog-card-meta">
+
+                        <span>ML Project</span>
+
+                        <span class="blog-status draft">
+                            Draft
+                        </span>
+
+                    </div>
+
+                    <span class="blog-coming-soon">
+                        Article coming soon
+                    </span>
+
+                </article>
+
+            </div>
+
+            <!-- EMPTY SEARCH RESULT -->
+
+            <div class="blog-empty" id="blogEmpty" hidden>
+
+                <h3>No articles found.</h3>
+
+                <p>
+                    Try another search term or category.
+                </p>
+
+                <button type="button" id="blogReset">
+                    Reset filters
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="blog-footer">
+
+        <a href="../index.html">
+            ← Back to Portfolio
+        </a>
+
+        <p>
+            © <span id="blogYear"></span> Harsh Verma.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="../js/blog.js"></script>
+
+</body>
+
+</html>

@@ -1,9 +1,12 @@
+
 /* =========================================================
    HARSH.OS — PORTFOLIO
    Main Design System
    ========================================================= */
 
 :root {
+    color-scheme: dark;
+
     --bg: #080808;
     --surface: #101010;
     --surface-2: #151515;
@@ -11,10 +14,42 @@
     --muted: #969696;
     --line: #292929;
     --accent: #ffffff;
+
+    --header-bg: rgba(8, 8, 8, 0.82);
+    --header-border: rgba(255, 255, 255, 0.08);
+    --terminal-bg: #050505;
+
     --max-width: 1180px;
     --radius: 18px;
     --transition: 0.3s ease;
 }
+
+/* LIGHT THEME */
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #f5f6f8;
+    --surface: #ffffff;
+    --surface-2: #e9edf2;
+    --text: #17191d;
+    --muted: #626873;
+    --line: #d8dce2;
+    --accent: #17191d;
+
+    --header-bg: rgba(245, 246, 248, 0.90);
+    --header-border: rgba(0, 0, 0, 0.10);
+    --terminal-bg: #ffffff;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+
+/* =========================================================
+   RESET & BASE
+   ========================================================= */
 
 * {
     margin: 0;
@@ -64,7 +99,8 @@ body {
 .search-trigger:focus-visible,
 .search-suggestion-chip:focus-visible,
 .filter-btn:focus-visible,
-.filter-reset-btn:focus-visible {
+.filter-reset-btn:focus-visible,
+.theme-toggle:focus-visible {
     border-radius: 999px;
     outline-offset: 4px;
 }
@@ -111,9 +147,9 @@ button {
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(8, 8, 8, 0.82);
+    background: var(--header-bg);
     backdrop-filter: blur(18px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid var(--header-border);
 }
 
 .navbar {
@@ -166,7 +202,7 @@ button {
 .search-trigger:hover {
     color: var(--text);
     background: var(--surface-2);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .search-shortcut {
@@ -213,6 +249,36 @@ button {
     color: var(--text);
     cursor: pointer;
     font-size: 1.5rem;
+}
+
+
+/* =========================================================
+   THEME TOGGLE
+   ========================================================= */
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.theme-toggle:hover {
+    background: var(--surface-2);
+    border-color: var(--muted);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 4px;
 }
 
 
@@ -489,7 +555,7 @@ main {
 
 .skill-card:hover {
     transform: translateY(-6px);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .skill-number {
@@ -572,7 +638,7 @@ main {
 .filter-btn:hover {
     color: var(--text);
     background: var(--surface-2);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .filter-btn.is-active,
@@ -611,7 +677,7 @@ main {
 
 .filter-reset-btn:hover {
     background: var(--surface-2);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .projects-grid[hidden],
@@ -679,7 +745,7 @@ main {
 
 .project-card:hover {
     transform: translateY(-7px);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .project-top {
@@ -785,7 +851,7 @@ main {
 }
 
 .project-link.disabled {
-    color: #8a8a8a;
+    color: var(--muted);
     font-weight: 500;
     cursor: default;
 }
@@ -811,11 +877,11 @@ main {
 .terminal {
     overflow: hidden;
 
-    background: #050505;
+    background: var(--terminal-bg);
     border: 1px solid var(--line);
     border-radius: 18px;
 
-    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.18);
 }
 
 .terminal-header {
@@ -833,7 +899,7 @@ main {
     width: 9px;
     height: 9px;
     border-radius: 50%;
-    background: #555;
+    background: #777;
 }
 
 .terminal-header p {
@@ -1066,7 +1132,7 @@ body.search-open {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    box-shadow: 0 28px 90px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 28px 90px rgba(0, 0, 0, 0.35);
     overflow: hidden;
 }
 
@@ -1116,7 +1182,7 @@ body.search-open {
 .search-clear:hover,
 .search-close:hover {
     color: var(--text);
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .search-notice {
@@ -1227,7 +1293,7 @@ body.search-open {
 }
 
 .search-suggestion-chip:hover {
-    border-color: #4a4a4a;
+    border-color: var(--muted);
 }
 
 .search-footer {
@@ -1316,7 +1382,6 @@ body.search-open {
         gap: 10px;
         padding-left: 25px;
     }
-
 }
 
 
@@ -1389,6 +1454,16 @@ body.search-open {
         display: none;
     }
 
+    .theme-toggle {
+        padding: 7px 9px;
+        gap: 5px;
+        font-size: 0.74rem;
+    }
+
+    .nav-controls {
+        gap: 7px;
+    }
+
     .search-overlay {
         padding: 16px 12px;
     }
@@ -1401,6 +1476,11 @@ body.search-open {
         display: none;
     }
 }
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
     html {
